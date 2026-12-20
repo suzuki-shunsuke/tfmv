@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/google/go-jsonnet v0.22.0
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/lintnet/go-jsonnet-native-functions v0.4.2
 	github.com/minamijoyo/hcledit v0.2.19
 	github.com/spf13/afero v1.15.0
