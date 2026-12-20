@@ -31,28 +31,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Darwin_all.tar.gz",
-      "checksum": "E2C896685FCDB3EC255CE30E86AB073D56F3C02EB539061E749E98D9BE1FC2B6",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.6/goreleaser_Darwin_all.tar.gz",
+      "checksum": "626CB204A85E69F8863FC46379A741B6AC95316280A275A36C11003CA742A1AD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Linux_arm64.tar.gz",
-      "checksum": "CFCE0AFC7BCC14447DF211CC10C0012CFC395646070BCF23E840B16CBCE6D204",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.6/goreleaser_Linux_arm64.tar.gz",
+      "checksum": "C2186D626995175F51927D895E2A596DD2CF9DA3BE076349A39A20E7E0562B1B",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Linux_x86_64.tar.gz",
-      "checksum": "A36D5D7D07A5E538E052CEF2A9F93F1CD4AF493CF5A3712B9177C1EBE360F0E7",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.6/goreleaser_Linux_x86_64.tar.gz",
+      "checksum": "73322553FCADDE34CB79B8F889D97F08065D9EB33D54AA99A14500FD3C3DEF02",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Windows_arm64.zip",
-      "checksum": "77D4BE0ACC0ECE90EB7A067C5B317824C2B99AD7F4636915AF2B73F767230219",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.6/goreleaser_Windows_arm64.zip",
+      "checksum": "4545798C0754F4FC313412F9A7D96E696CD3BB3187C5D0AB4D62BF9BABE06875",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.3/goreleaser_Windows_x86_64.zip",
-      "checksum": "EF69177888FD7F4048A101F3CCA8CC62A56B05B246201798FCA5214304BA693D",
+      "id": "github_release/github.com/goreleaser/goreleaser/v2.20.6/goreleaser_Windows_x86_64.zip",
+      "checksum": "1C0A7E20EDA1E5C03218FC115B4DA21044F1657281B1B459DC36FA2FD5B787B2",
       "algorithm": "sha256"
     },
     {
