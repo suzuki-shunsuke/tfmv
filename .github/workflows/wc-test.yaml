@@ -53,7 +53,7 @@ jobs:
 
       - uses: aquaproj/aqua-installer@v4.1.2
         with:
-          aqua_version: v2.66.1
+          aqua_version: v2.66.6
       - run: go install ./cmd/tfmv
       - run: tfmv --version
       - run: tfmv --help
