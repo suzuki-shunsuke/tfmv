@@ -7,7 +7,7 @@ require (
 	github.com/hashicorp/hcl/v2 v2.25.0
 	github.com/lintnet/go-jsonnet-native-functions v0.4.2
 	github.com/minamijoyo/hcledit v0.2.19
-	github.com/spf13/afero v1.15.0
+	github.com/spf13/afero v1.16.1
 	github.com/spf13/pflag v1.1.0
 	github.com/suzuki-shunsuke/slog-error v0.2.2
 	github.com/suzuki-shunsuke/slog-util v0.3.2
@@ -26,10 +26,10 @@ require (
 	github.com/rogpeppe/go-internal v1.13.1 // indirect
 	github.com/zclconf/go-cty v1.19.0 // indirect
 	golang.org/x/crypto v0.45.0 // indirect
-	golang.org/x/mod v0.29.0 // indirect
-	golang.org/x/sync v0.18.0 // indirect
-	golang.org/x/sys v0.38.0 // indirect
-	golang.org/x/text v0.31.0 // indirect
-	golang.org/x/tools v0.38.0 // indirect
+	golang.org/x/mod v0.41.0 // indirect
+	golang.org/x/sync v0.23.0 // indirect
+	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/tools v0.49.0 // indirect
 	sigs.k8s.io/yaml v1.4.0 // indirect
 )
